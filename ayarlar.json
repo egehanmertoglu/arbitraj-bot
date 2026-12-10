@@ -1,0 +1,7 @@
+{
+  "borsalar": ["binance", "okx", "bybit"],
+  "ucretler_yuzde": {"binance": 0.10, "okx": 0.10, "bybit": 0.10, "kraken": 0.40, "coinbase": 0.60},
+  "guvenlik_payi_yuzde": 0.05,
+  "baslangic_bakiye_usd": 1000,
+  "gecikme_ms": 300
+}
